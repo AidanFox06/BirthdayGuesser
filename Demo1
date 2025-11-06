@@ -1,0 +1,17 @@
+# Simple Python script that calculates the user's age in months
+
+# Get user input
+name = input("What is your name? ")
+age = int(input("How old are you? "))
+
+# Use arithmetic to calculate age in months
+age_in_months = age * 12
+
+# Display result using print()
+print("Hello, " + name + "!")
+print("You are approximately " + str(age_in_months) + " months old.")
+
+# Demonstrate data types
+print("Type of name variable:", type(name))
+print("Type of age variable:", type(age))
+print("Type of age_in_months variable:", type(age_in_months))
